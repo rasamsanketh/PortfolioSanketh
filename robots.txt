@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Disallow: /private/
+
+Sitemap: https://rasamsanketh.com/sitemap.xml
+
+# Crawl delay (in seconds)
+Crawl-delay: 1

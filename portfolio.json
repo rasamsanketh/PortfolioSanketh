@@ -1,0 +1,29 @@
+{
+  "name": "Rasam Sanketh - Professional Portfolio",
+  "version": "1.0.0",
+  "description": "A modern, responsive, and interactive portfolio website",
+  "author": "Rasam Sanketh",
+  "email": "rasamsanketh126@gmail.com",
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "web-developer",
+    "react",
+    "node.js",
+    "javascript",
+    "responsive"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rasamsanketh/portfolio"
+  },
+  "social": {
+    "github": "https://github.com/rasamsanketh",
+    "linkedin": "https://linkedin.com/in/rasamsanketh",
+    "email": "rasamsanketh126@gmail.com"
+  },
+  "contact": {
+    "phone": "+91 9063612385",
+    "location": "Hyderabad City, HYD 500065"
+  }
+}
